@@ -4,4 +4,4 @@
 1. [Леоненко Роман](https://github.com/k0swel)
 2. [Солнцева Анастасия](https://github.com/Nastyasolnyyt)
 3. Горлов Олег
-4. Гуссер Мария
+4. [Гуссер Мария](https://github.com/Mariguss)
