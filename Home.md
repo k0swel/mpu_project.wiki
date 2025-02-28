@@ -5,3 +5,7 @@
 2. [Солнцева Анастасия](https://github.com/Nastyasolnyyt)
 3. Горлов Олег
 4. [Гуссер Мария](https://github.com/Mariguss)
+
+## RoadMap
+1. ### 21.02.2025 - 28.02.2025
+Создан репозиторий и wiki.
